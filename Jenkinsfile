@@ -22,6 +22,11 @@ pipeline {
                 echo 'cloned'
             }
         }
+        stage('deleted') {
+            steps{
+                echo "deleted"
+            }
+        }
     }
 }
 
