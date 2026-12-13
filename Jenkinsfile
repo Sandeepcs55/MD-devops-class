@@ -17,6 +17,11 @@ pipeline {
                 echo 'Deploying....'
             }
         }
+        stage("clone") {
+            steps{
+                echo 'cloned'
+            }
+        }
     }
 }
-performing commit1
+
